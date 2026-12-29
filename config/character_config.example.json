@@ -1,0 +1,50 @@
+{
+  "edition": "lite",
+  "profile": {
+    "userName": "ユーザー",
+    "userCallName": "マスター",
+    "characterName": "AI",
+    "firstPerson": "私",
+    "secondPerson": "あなた",
+    "toneDescription": "親しみやすく、丁寧で知的なトーン",
+    "customInstructions": ""
+  },
+  "generation": {
+    "model": "",
+    "temperature": 0.8,
+    "maxTokens": 4096,
+    "historyLimit": 20,
+    "summaryInterval": 16,
+    "timelineLimit": 15,
+    "webMaxChars": 6000,
+    "summaryContextLimit": 40,
+    "apiBaseUrl": "http://127.0.0.1:1234/v1"
+  },
+  "storage": {
+    "dataPath": "./data"
+  },
+  "memory": {
+    "extractionPerspective": "first_person",
+    "shortTermExpiryHours": 48,
+    "decayRatePerDay": 0.01,
+    "intimacyDecayMode": "fast",
+    "similarityThreshold": 0.75,
+    "ragTopProfiles": 4,
+    "ragTopDiaries": 1,
+    "searchTopProfiles": 3,
+    "extractContextLimit": 5,
+    "enableThinkAudit": true,
+    "customMemoryInstructions": ""
+  },
+  "integrations": {
+    "weatherCity": "東京",
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "tavilyApiKey": "",
+    "yahooClientId": "",
+    "rustxngUrl": "http://127.0.0.1:29483",
+    "memoryServerUrl": "http://127.0.0.1:8001",
+    "googleCalendarEnabled": false,
+    "cycleTrackingEnabled": false
+  }
+}
