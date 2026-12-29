@@ -8,6 +8,14 @@
 **Synaptide（シナプタイド）** は、LM Studio と連携して基本ローカル環境で動作する、認知科学ベースの AI 対話クライアント＆長期記憶ハーネスです。
 会話ログや記憶データはすべてあなたの PC 内に保存され、外部サーバーへ送信されることはありません（※Web 検索・URL 読込・天気・カレンダー等の外部連携利用時のみ、検索語・URL・座標・予定データなど必要な情報が各取得先へ送られます）。
 
+> 無料版 **Synaptide Lite** のソースコード一式です。
+> ZIP で手軽に導入したい方や、長期記憶エンジン・外部連携を備えた **Pro 版** は BOOTH ページからどうぞ。
+>
+> - **Lite 版（無料 ZIP）**：[BOOTH でダウンロード](https://souzen-ai.booth.pm/items/9551863)
+> - **Pro 版（フル機能）**：[BOOTH で詳細を見る](https://souzen-ai.booth.pm/items/9551977)
+> - **製品紹介（note）**：[Synaptide 紹介記事](https://note.com/toki_souzen_ai/n/n949f682280e8)
+> - **導入ガイド（Notion）**：[初心者向け導入＆使い方ガイド](https://synaptide.notion.site/f562d37a918f838eb05301024ccde7b8?source=copy_link)
+
 ---
 
 ## 主な特徴
@@ -59,17 +67,19 @@
 
 ---
 
-## クイックスタート（Windows）
+## クイックスタート（Windows 10 / 11）
 
 ### 1. 事前準備
 1. **Node.js（LTS版）** をインストールします。
 2. **LM Studio** をインストールし、ローカルサーバー（CORS 有効）を起動します。
-  - **推奨量子化**: **Q4_K_M 以上**（Q3系でも動作しますが、JSON 崩れや記憶抽出精度の低下が起きやすくなります）。
-  - **コンテキスト長**: `8192` 以上推奨（4K〜8K 環境では設定画面で Web 読込文字数や会話件数を下げて調整してください）。
-  - **チャットテンプレート（Gemma 4 使用時は必須）**: 思考タグ（`<think>` / `<reply>`）と途中差し込みの `role: "system"` に対応した指定のカスタム Jinja テンプレートを適用してください（Qwen / Llama など他モデルでは貼り付けず、モデル標準テンプレートを使用してください）。
+   - **推奨量子化**: **Q4_K_M 以上**（Q3系でも動作しますが、JSON 崩れや記憶抽出精度の低下が起きやすくなります）。
+   - **コンテキスト長**: `8192` 以上推奨（4K〜8K 環境では設定画面で Web 読込文字数や会話件数を下げて調整してください）。
+   - **チャットテンプレート（Gemma 4 使用時は必須）**: 思考タグ（`<think>` / `<reply>`）と途中差し込みの `role: "system"` に対応した指定のカスタム Jinja テンプレートを適用してください（詳細は[導入ガイド](https://synaptide.notion.site/f562d37a918f838eb05301024ccde7b8?source=copy_link)を参照。Qwen / Llama など他モデルでは貼り付けず、モデル標準テンプレートを使用してください）。
 3. *(Pro版のみ)* **Python 3.10 以上** をインストールします（インストール時に「Add Python to PATH」にチェックを入れてください）。
 
 ### 2. セットアップ＆起動
+※ パス長や同期トラブルを避けるため、OneDrive 内や深い階層ではなく `C:\Synaptide_Lite` のような浅いフォルダへ展開してください。
+
 1. フォルダ内の **`02_setup.bat`** をダブルクリックして、必要なパッケージをインストールします（RustXNG / RustScrapling も Lite・Pro ともに公式リリースから自動取得されます）。
 2. 完了後、**`03_boot.bat`** をダブルクリックするとサーバーが起動し、ブラウザで `http://localhost:3000` が開きます。
 
@@ -96,11 +106,16 @@
 
 ## 公式リンク・最新情報
 
+- **BOOTH（ZIP ダウンロード・販売ページ）**
+  - [ショップトップ（宗前 扇太郎 / Synaptide公式）](https://souzen-ai.booth.pm/)
+  - [Synaptide Lite（無料版）](https://souzen-ai.booth.pm/items/9551863)
+  - [Synaptide Pro（有料版）](https://souzen-ai.booth.pm/items/9551977)
 - **導入＆使い方ガイド（Notion）**
-  [Synaptide 初心者向け導入＆使い方ガイド](https://synaptide.notion.site/f562d37a918f838eb05301024ccde7b8?source=copy_link)
-- **開発ノート・製品紹介・アップデート情報（note）**
-  [開発者の note（開発記録・設計思想・アップデート情報）](https://note.com/toki_souzen_ai)
+  - [Synaptide 初心者向け導入＆使い方ガイド](https://synaptide.notion.site/f562d37a918f838eb05301024ccde7b8?source=copy_link)
+- **製品紹介・開発ノート・アップデート情報（note）**
+  - [Synaptide 製品紹介記事](https://note.com/toki_souzen_ai/n/n949f682280e8)
+  - [開発者の note アカウント](https://note.com/toki_souzen_ai)
 - **お問い合わせ・フィードバック**
-  noteのコメント、または各SNSのDMまでお気軽にどうぞ。
+  - [X（旧 Twitter）](https://x.com/0112sentaro_ai) の DM、または note のコメントまでお気軽にどうぞ。
 
 **制作・著作**: 宗前 扇太郎（SOUZEN SENTAROU）
