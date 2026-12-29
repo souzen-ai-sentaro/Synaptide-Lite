@@ -116,6 +116,6 @@
   - [Synaptide 製品紹介記事](https://note.com/toki_souzen_ai/n/n949f682280e8)
   - [開発者の note アカウント](https://note.com/toki_souzen_ai)
 - **お問い合わせ・フィードバック**
-  - [X（旧 Twitter）](https://x.com/0112sentaro_ai) の DM、または note のコメントまでお気軽にどうぞ。
+　- [X（旧 Twitter）](https://x.com/Synaptide_ai) の DM、または note のコメントまでお気軽にどうぞ。
 
 **制作・著作**: 宗前 扇太郎（SOUZEN SENTAROU）
